@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Kaartjes privacy policy &mdash; Roman Pronskiy</title>
+    <meta name="description" content="I build tools for developers and music makers. Previously, I led PhpStorm at JetBrains and founded The PHP Foundation.">
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/favicon.png"/>
+    <link href="mailto:roman@pronskiy.com" rel="me">
+    <link href="https://phpc.social/@pronskiy" rel="me">
+    <link rel="webmention" href="https://webmention.io/pronskiy.com/webmention" />
+        <meta name="robots" content="index, follow">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://pronskiy.com/assets/css/app.css">
+    <link id="hljs-light" rel="stylesheet" href="//unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/github.min.css" media="(prefers-color-scheme: light)">
+    <link id="hljs-dark" rel="stylesheet" href="//unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/github-dark.min.css" media="(prefers-color-scheme: dark)">
+    <script src="//unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+    <script>
+    // Colour scheme. The CSS follows the OS unless <html data-theme> forces a
+    // side; a choice made in the footer is kept in localStorage and applied
+    // here, in the head, so a forced theme never flashes on load. The
+    // highlight.js sheets and the theme-color metas pick a side by media
+    // query, so they are switched by hand too.
+    (function () {
+      function apply(t) {
+        var root = document.documentElement;
+        if (t) root.setAttribute('data-theme', t); else root.removeAttribute('data-theme');
+        var light = document.getElementById('hljs-light'), dark = document.getElementById('hljs-dark');
+        if (light) light.media = t ? (t === 'light' ? 'all' : 'not all') : '(prefers-color-scheme: light)';
+        if (dark)  dark.media  = t ? (t === 'dark'  ? 'all' : 'not all') : '(prefers-color-scheme: dark)';
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          var side = t || (m.media.indexOf('dark') > -1 ? 'dark' : 'light');
+          m.content = side === 'dark' ? '#121212' : '#ffffff';
+        });
+      }
+      function saved() {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        return t === 'light' || t === 'dark' ? t : '';
+      }
+      window.theme = {
+        get: saved,
+        set: function (t) {
+          try { if (t) localStorage.setItem('theme', t); else localStorage.removeItem('theme'); } catch (e) {}
+          apply(t);
+        },
+        apply: apply
+      };
+      apply(saved());
+    })();
+    </script>
+
+    <meta property="og:url" content="https://pronskiy.com/kaartjes/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kaartjes privacy policy">
+    <meta property="og:description" content="Roman Pronskiy &mdash; I build tools for developers and music makers. Previously, I led PhpStorm at JetBrains and founded The PHP Foundation.">
+    <meta property="og:image" content="https://pronskiy.com/assets/share/kaartjes-privacy.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="https://pronskiy.com">
+    <meta property="twitter:url" content="https://pronskiy.com/kaartjes/privacy/">
+    <meta name="twitter:title" content="Kaartjes privacy policy">
+    <meta name="twitter:description" content="I build tools for developers and music makers. Previously, I led PhpStorm at JetBrains and founded The PHP Foundation.">
+    <meta name="twitter:image" content="https://pronskiy.com/assets/share/kaartjes-privacy.jpg">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <link rel="alternate" type="application/atom+xml" href="https://pronskiy.com/atom.xml" title="Roman Pronskiy activity feed"/>
+        </head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+
+<nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+        <a href="/" class="brand">Roman Pronskiy</a>        <ul>
+            <li><a href="/projects/">Projects</a></li>
+            <li><a href="/blog/">Writing</a></li>
+            <li><a href="/videos/">Talks &amp; videos</a></li>
+            <li><a href="/archive/">Archive</a></li>
+            <li class="nav-toggle">
+                                <button type="button" class="theme-toggle" aria-label="Switch to dark mode" data-tip="Switch to dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.828 14.828a4 4 0 1 0 -5.656 -5.656a4 4 0 0 0 5.656 5.656z"/><path d="M6.343 17.657l-1.414 1.414"/><path d="M6.343 6.343l-1.414 -1.414"/><path d="M17.657 6.343l1.414 -1.414"/><path d="M17.657 17.657l1.414 1.414"/><path d="M4 12h-2"/><path d="M12 4v-2"/><path d="M20 12h2"/><path d="M12 20v2"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/></svg>
+                </button>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<main id="main-content" tabindex="-1">
+<article class="page">
+    <header class="page-header">
+        <h1>Kaartjes privacy policy</h1>
+            </header>
+
+    <div class="prose">
+        <p>Last updated: 15 December 2026</p>
+
+<p>Kaartjes is a flashcard app for learning Dutch, made by Roman Pronskiy. It has no accounts, no ads, no analytics and no tracking. I don't run a server for it and I don't receive your data.</p>
+
+<h2 id="your-words-and-progress">Your words and progress</h2>
+
+<p>Your words, your learning progress and your answer history are stored in three files: words.json, progress.json and reviews.jsonl. They live in your own iCloud Drive, in the Kaartjes folder, and sync between your devices through Apple's iCloud under Apple's privacy policy. If iCloud is off, they stay on your iPhone, in Files › On My iPhone › Kaartjes. Deleting the app or the folder deletes them.</p>
+
+<h2 id="filling-in-words-with-claude-optional">Filling in words with Claude (optional)</h2>
+
+<p>This is off unless you turn it on. When it is on, each new word you add is sent to the AI provider you chose, OpenRouter or Anthropic, so that Claude can fill in its translation, article, forms and example sentences. What is sent: the Dutch word, and the sentence you shared it from if you added it through the Share menu. To write new example sentences, the word's English meaning, part of speech and current example sentences are sent too. Nothing else is sent: no name, no contact details, no device identifiers beyond what any internet request carries.</p>
+
+<p>The request uses your own API key and goes straight from your iPhone to the provider. The provider handles it under its own privacy policy (openrouter.ai/privacy, anthropic.com/legal/privacy). Your API key is stored only in the Keychain on your iPhone, never in iCloud Drive.</p>
+
+<h2 id="sharing-words-from-other-apps">Sharing words from other apps</h2>
+
+<p>When you share text to Kaartjes, it is saved in a small file inside the app on your iPhone until the app adds it to your words.</p>
+
+<h2 id="audio">Audio</h2>
+
+<p>Dutch pronunciation uses the speech voices built into iOS, on your device.</p>
+
+<h2 id="children">Children</h2>
+
+<p>Kaartjes is not aimed at children under 13 and does not knowingly collect data from anyone.</p>
+
+<h2 id="changes-and-contact">Changes and contact</h2>
+
+<p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="&#x6d;&#x61;&#105;&#108;t&#x6f;&#x3a;&#114;&#111;&#109;&#x61;&#x6e;&#64;&#112;&#114;&#x6f;&#x6e;&#x73;&#107;&#105;y&#x2e;&#x63;&#111;&#109;">roman@pronskiy.com</a>.</p>
+
+    </div>
+</article>
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <span>© Roman Pronskiy</span>
+        <span class="site-footer-right">
+            <a href="https://pronskiy.com/atom.xml">Feed</a>
+        </span>
+    </div>
+</footer>
+
+
+<script>hljs.highlightAll();</script>
+<script>
+// Footer colour-scheme toggle. It flips between light and dark; choosing the
+// side the OS already prefers clears the override, so "follow the system" is
+// reachable without a third state. Which icon shows is decided in CSS from the
+// same tokens as the colours. Another tab changing the choice arrives through
+// the storage event.
+(function () {
+  var btn = document.querySelector('.theme-toggle');
+  if (!btn || !window.theme) return;
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function os() { return mq.matches ? 'dark' : 'light'; }
+  function effective() { return window.theme.get() || os(); }
+  function sync() {
+    var label = 'Switch to ' + (effective() === 'dark' ? 'light' : 'dark') + ' mode';
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('data-tip', label);
+  }
+  btn.addEventListener('click', function () {
+    var next = effective() === 'dark' ? 'light' : 'dark';
+    window.theme.set(next === os() ? '' : next);
+    sync();
+  });
+  mq.addEventListener('change', sync);
+  window.addEventListener('storage', function (e) {
+    if (e.key === 'theme') { window.theme.apply(window.theme.get()); sync(); }
+  });
+  sync();
+})();
+</script>
+<script>
+// Video strip: retract the edge fades at whichever end of the scroll you reach.
+(function() {
+  var strip = document.querySelector('.reel-strip');
+  if (!strip) return;
+  function update() {
+    strip.classList.toggle('is-scrolled', strip.scrollLeft > 4);
+    strip.classList.toggle('is-at-end', strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4);
+  }
+  strip.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+<script>
+(function() {
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*';
+  document.querySelectorAll('[data-scramble]').forEach(function(el) {
+    var original = el.textContent.trim();
+    var box = el.closest('h1, h2, h3, p') || el.parentElement;
+    var queue = [];
+    var cells = [];
+    var frame = 0;
+    var rafId = null;
+
+    // Random glyphs have random widths, so swapping them into the text used to
+    // re-wrap the heading mid-effect and shove the whole page up or down.
+    // freeze() rebuilds the text as fixed-width cells (one per glyph, sized
+    // from the original text, words unbreakable, whitespace untouched) and
+    // locks the heading's height; thaw() restores the plain text afterwards
+    // so the resting heading renders exactly as before, kerning included.
+    function freeze() {
+      el.textContent = original;
+      var node = el.firstChild, range = document.createRange(), widths = [];
+      for (var i = 0; i < original.length; i++) {
+        range.setStart(node, i);
+        range.setEnd(node, i + 1);
+        widths.push(range.getBoundingClientRect().width);
+      }
+      box.style.height = box.getBoundingClientRect().height + 'px';
+      var frag = document.createDocumentFragment(), word = null;
+      cells = [];
+      for (var j = 0; j < original.length; j++) {
+        var ch = original[j];
+        if (/\s/.test(ch)) { frag.appendChild(document.createTextNode(ch)); cells.push(null); word = null; continue; }
+        if (!word) { word = document.createElement('span'); word.style.whiteSpace = 'nowrap'; frag.appendChild(word); }
+        var cell = document.createElement('span');
+        cell.style.display = 'inline-block';
+        cell.style.width = widths[j] + 'px';
+        cell.style.textAlign = 'center';
+        cell.textContent = ch;
+        word.appendChild(cell);
+        cells.push(cell);
+      }
+      el.textContent = '';
+      el.appendChild(frag);
+    }
+
+    function thaw() {
+      el.textContent = original;
+      box.style.height = '';
+      cells = [];
+    }
+
+    el.addEventListener('mouseenter', function() {
+      if (reducedMotion.matches) return;
+      if (rafId) cancelAnimationFrame(rafId);
+      freeze();
+      queue = [];
+      for (var i = 0; i < original.length; i++) {
+        var start = Math.floor(Math.random() * 20);
+        var end = start + Math.floor(Math.random() * 20) + 10;
+        queue.push({ to: original[i], start: start, end: end, char: null });
+      }
+      frame = 0;
+      update();
+    });
+
+    reducedMotion.addEventListener('change', function () {
+      if (reducedMotion.matches && rafId) { cancelAnimationFrame(rafId); rafId = null; thaw(); }
+    });
+
+    function randomChar() { return chars[Math.floor(Math.random() * chars.length)]; }
+
+    function update() {
+      var complete = 0;
+      for (var i = 0; i < queue.length; i++) {
+        var item = queue[i], cell = cells[i];
+        if (!cell) { complete++; continue; }           // whitespace never scrambles
+        if (frame >= item.end) { complete++; cell.textContent = item.to; }
+        else if (frame >= item.start) {
+          if (!item.char || Math.random() < 0.28) item.char = randomChar();
+          cell.textContent = item.char;
+        }
+      }
+      if (complete < queue.length) { frame++; rafId = requestAnimationFrame(update); }
+      else { rafId = null; thaw(); }
+    }
+  });
+})();
+</script>
+<script type="module">
+// Wrap-shifter: when the window resizes and the masthead intro paragraphs re-wrap,
+// the words that jump to a different line briefly glitch before settling.
+// pretext predicts the new line count without triggering a reflow, so we only
+// run the effect when the wrap actually changes.
+import { prepare, layout } from 'https://esm.sh/@chenglou/pretext@0.0.5';
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const intros = document.querySelectorAll('.masthead-intro');
+if (intros.length) {
+  const GLITCH_CHARS = '░▒▓█◆◇○●#@!*%&?+<>/\\';
+  const state = new Map();
+
+  function wrapWords(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+    });
+    const textNodes = [];
+    let t;
+    while ((t = walker.nextNode())) textNodes.push(t);
+    const words = [];
+    for (const node of textNodes) {
+      const frag = document.createDocumentFragment();
+      const parts = node.nodeValue.split(/(\s+)/);
+      for (const part of parts) {
+        if (!part) continue;
+        if (/^\s+$/.test(part)) {
+          frag.appendChild(document.createTextNode(part));
+        } else {
+          const span = document.createElement('span');
+          span.className = 'ws-word';
+          span.textContent = part;
+          span.dataset.original = part;
+          frag.appendChild(span);
+          words.push(span);
+        }
+      }
+      node.replaceWith(frag);
+    }
+    return words;
+  }
+
+  function snapshotTops(words) {
+    return words.map((w) => Math.round(w.getBoundingClientRect().top));
+  }
+
+  function predictedLineCount(intro) {
+    const cs = getComputedStyle(intro);
+    const font = `${cs.fontSize} ${cs.fontFamily}`;
+    const lineHeight = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.5;
+    const width = intro.clientWidth - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0);
+    try {
+      const prepared = prepare(intro.textContent, font);
+      const { lineCount } = layout(prepared, width, lineHeight);
+      return lineCount;
+    } catch (e) {
+      return -1;
+    }
+  }
+
+  function glitch(span) {
+    if (reducedMotion.matches) return;
+    const original = span.dataset.original || span.textContent;
+    if (span._glitchRaf) cancelAnimationFrame(span._glitchRaf);
+    span.classList.add('ws-glitch');
+    let frame = 0;
+    const duration = 18 + Math.floor(Math.random() * 8);
+    const tick = () => {
+      if (reducedMotion.matches || frame >= duration) {
+        span.textContent = original;
+        span.classList.remove('ws-glitch');
+        span._glitchRaf = null;
+        return;
+      }
+      let out = '';
+      const progress = frame / duration;
+      for (let i = 0; i < original.length; i++) {
+        // reveal characters from left to right as we progress
+        if (i / original.length < progress && Math.random() < 0.7) {
+          out += original[i];
+        } else {
+          out += GLITCH_CHARS[Math.floor(Math.random() * GLITCH_CHARS.length)];
+        }
+      }
+      span.textContent = out;
+      frame++;
+      span._glitchRaf = requestAnimationFrame(tick);
+    };
+    tick();
+  }
+
+  // initialize
+  for (const intro of intros) {
+    const words = wrapWords(intro);
+    state.set(intro, {
+      words,
+      tops: snapshotTops(words),
+      lines: predictedLineCount(intro)
+    });
+  }
+
+  let timer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      for (const intro of intros) {
+        const s = state.get(intro);
+        const newLines = predictedLineCount(intro);
+        // bail out cheaply if pretext says the wrap didn't change
+        if (newLines === s.lines) {
+          s.tops = snapshotTops(s.words);
+          continue;
+        }
+        s.lines = newLines;
+        const newTops = snapshotTops(s.words);
+        for (let i = 0; i < s.words.length; i++) {
+          if (newTops[i] !== s.tops[i]) glitch(s.words[i]);
+        }
+        s.tops = newTops;
+      }
+    }, 90);
+  });
+}
+</script>
+<script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-22346462-1', 'pronskiy.com');
+    ga('send', 'pageview');
+
+</script>
+</body>
+</html>
